@@ -1,9 +1,8 @@
 public class Piece {
-    Color pieceColor;
-    Place piecePlace;
-
-    public Piece(Place piecePlace,Color pieceColor){
-        this.piecePlace = piecePlace;
-        this.pieceColor = pieceColor;
+    Place place;
+    Color color;
+    public Piece(Place place, Color color){
+        this.place = place;
+        this.color = color;
     }
 }
